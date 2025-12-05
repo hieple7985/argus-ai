@@ -1,0 +1,13 @@
+[package]
+name = "moveguard_ai"
+version = "0.0.1"
+authors = ["MoveGuard AI"]
+
+[addresses]
+moveguard_ai = "0xde44c31c832e8854f925979af9859eeb243f778df3540145134434729ba48eb0" # user Aptos account address
+
+[dev-addresses]
+moveguard_ai = "0xde44c31c832e8854f925979af9859eeb243f778df3540145134434729ba48eb0"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework", rev = "testnet" }
